@@ -1,0 +1,4 @@
+# width height obstacles statusChance enemies rankBonus factoryInterval
+12 12 10 10 1 0 4
+12 12 14 15 2 1 4
+14 14 18 20 3 2 3

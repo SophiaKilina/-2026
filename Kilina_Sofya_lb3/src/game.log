@@ -1,0 +1,33 @@
+[PROGRAM INFO] Starting new game
+[GAME INFO] Player created with ability type 0
+[GAME INFO] Level 1 started
+[GAME INFO] Player moved to (0,0)
+[GAME INFO] Player ended turn
+[GAME INFO] Player moved to (3,0)
+[GAME INFO] Player ended turn
+[GAME INFO] Player moved to (3,3)
+[GAME INFO] Player ended turn
+[GAME INFO] Player moved to (6,3)
+[GAME INFO] Player ended turn
+[GAME INFO] Player moved to (6,3)
+[GAME INFO] Player ended turn
+[GAME INFO] Player moved to (6,5)
+[GAME INFO] Player ended turn
+[GAME INFO] Player moved to (6,5)
+[GAME INFO] Player ended turn
+[GAME INFO] Player moved to (6,5)
+[GAME INFO] Player ended turn
+[PROGRAM INFO] Attempt to save game
+[PROGRAM INFO] Game saved successfully
+[PROGRAM INFO] Starting new game
+[GAME INFO] Player created with ability type 0
+[GAME INFO] Level 1 started
+[GAME INFO] Player moved to (3,0)
+[GAME INFO] Player ended turn
+[PROGRAM INFO] Attempt to save game
+[PROGRAM INFO] Game saved successfully
+[GAME ERROR] Invalid ability index 99
+[PROGRAM INFO] Starting new game
+[GAME INFO] Player created with ability type 2
+[GAME INFO] Level 1 started
+[GAME ERROR] Player movement failed
